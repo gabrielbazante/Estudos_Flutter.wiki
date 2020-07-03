@@ -7,3 +7,7 @@
 ## 2º Projeto - Calculadora de IMC - Resultado: 
 
 ![Segundo Projeto - Calculadora de IMC](https://i.ibb.co/bFXSHrJ/calculadora-imc.jpg)
+
+## 3º Projeto - Conversor de Moedas - Resultado:
+
+![Terceiro Projeto - Conversor de Moedas](https://i.ibb.co/GsdwVBh/conversor-moedas.jpg)
