@@ -2,7 +2,7 @@
 
 ## 1º Projeto - Contador de Pessoas - Resultado: 
 
-![Primeiro Projeto - Contador de Pessoas](https://i.ibb.co/dPHWXdY/primeir-projeto.jpg)
+![Primeiro Projeto - Contador de Pessoas Restaurante](https://i.ibb.co/nmM8z71/primeir-projeto.jpg)
 
 ## 2º Projeto - Calculadora de IMC - Resultado: 
 
