@@ -15,3 +15,7 @@
 ## 4º Projeto - Lista de Tarefas - Resultado: 
 
 ![Quarto Projeto - Lista de Tarefas](https://i.ibb.co/tH985tC/lista-de-tarefas.jpg)
+
+## 5º Projeto - Buscador de Gifs - Resultado:
+
+![Quinto projeto - Buscador de Gifs](https://i.ibb.co/wrQcnxc/buscador-gifs.jpg)
