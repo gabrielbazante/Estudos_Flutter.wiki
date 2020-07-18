@@ -19,3 +19,7 @@
 ## 5º Projeto - Buscador de Gifs - Resultado:
 
 ![Quinto projeto - Buscador de Gifs](https://i.ibb.co/wrQcnxc/buscador-gifs.jpg)
+
+## 6º Projeto - Agenda de Contatos - Resultado:
+
+![Sexto projeto - Agenda de contatos](https://i.ibb.co/fnqJD7b/agenda-contatos.jpg)
